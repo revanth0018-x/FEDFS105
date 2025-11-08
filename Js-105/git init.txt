@@ -1,0 +1,17 @@
+git init
+Initialized empty Git repository in /yourfolder/.git/
+git add index.html
+
+git commit -m "Initial commit - added index.html"
+[master (root-commit) 1a2b3c4] Initial commit - added index.html
+ 1 file changed, 10 insertions(+)
+ create mode 100644 index.html
+git status
+On branch master
+nothing to commit, working tree clean
+git log
+commit 1a2b3c4 (HEAD -> master)
+Author: Your Name <you@example.com>
+Date:   Tue Oct 14 10:00 2025
+
+    Initial commit - added index.html

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form elements demo</title>
+    <style>
+        *{
+            background-color:whitesmoke;
+            text-align: center;
+        }
+        #b1{
+            background-color: white;
+            cursor: pointer;
+        }
+        nav a{
+            text-decoration: none;
+        }
+        header h1{
+            background-color: chocolate;
+        }
+    
+    </style>
+</head>
+<body>
+    <header>
+    <h1> Welcome to my profile</h1>
+    </header>
+    <nav>
+        <a href="#">Personal information</a>
+        <a href="#">Additional information</a>
+        <a href="#">prefrences </a>
+    </nav>
+
+    <form="a" method="get">
+    <fieldset>
+            <legend>Personal information</legend>
+            <label>Full name</label>
+            <input type="text" id="fname" name="fname" placeholder="enter your full nam" required> </input><br/>
+            <label>Email</label>
+            <input type="email" id="email" name="email" placeholder="enter email id" required></input><br/>
+            <label>Password</label>
+            <input type="password" id="name" required></input><br/>
+            <label>DOB</label>
+            <input type="date" id="DOB name="DOB" required></input><br/>
+            <label>Website url</label>
+            <input type="url" id="Website" name="web url" required></input><br/>
+        </fieldset>
+        <fieldset>
+            <label> Select Gender:</label><br/>
+            <label>Male</label>
+            <input type="radio" id="Male" name="email"></input>
+            <label>Female</label>
+            <input type="radio" id="Female" name="email"></input><br/>
+            <label>Languages:</label>
+            <label>Telugu:</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br/>
+            <label>English:</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br/>
+            <label>Hindi:</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br/>
+            <label>Japanese:</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br/>
+            <label>Select country</label>
+            <select id="country">
+                <option val="">Select country</option>
+                <option val="india">India</option>
+                <option val="Australia">Australia</option>
+                <option val="England">England</option>
+            </select><br/>
+            <label>About me:</label>
+            <textarea id="aboutme" name="aboutme" rows="5" placeholder="give breef intoduction about you"></textarea>
+        </fieldset>
+        <fieldset>
+            <legend> Additonal information</legend>
+            <label>Upload file</label>
+            <input type="file" id="file" name="file" accept=".pdf"/>
+            <div calss="buttons">
+                <input type="submit" value="submit" id="b1">
+                <input type="reset" value="reset" id="b1">
+                <input type="button" value="onclick" id="b1" onclick="alert(' Button was clicked')">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>
